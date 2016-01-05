@@ -1,1 +1,1 @@
-Welcome to the Java-Accessor-Method-Creator wiki!
+MORE TO COME SOON
